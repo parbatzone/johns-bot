@@ -1,0 +1,13 @@
+[
+  {
+    "id": "example_001",
+    "title": "Example Commission",
+    "artist": "123456789",
+    "commissioner": "987654321",
+    "description": "This is an example commission",
+    "budget": "$100",
+    "status": "pending",
+    "createdAt": "2024-01-01T00:00:00Z",
+    "dueDate": "2024-02-01T00:00:00Z"
+  }
+]

@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.local
+.DS_Store
+*.log
+dist/
+build/
+src/data/*.json
+!src/data/config.example.json
+!src/data/commissions.example.json

@@ -1,0 +1,17 @@
+{
+  "prefix": "!",
+  "color": "#7289DA",
+  "currency": "$",
+  "timezone": "UTC",
+  "language": "en",
+  "moderation": {
+    "enabled": true,
+    "autoMod": false,
+    "spamThreshold": 5
+  },
+  "commissions": {
+    "enabled": true,
+    "requireApproval": true,
+    "maxActive": 10
+  }
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "userId": "123456789",
+    "username": "example_user",
+    "commissionsCompleted": 5,
+    "rating": 4.8,
+    "joinedAt": "2024-01-01T00:00:00Z"
+  }
+]
